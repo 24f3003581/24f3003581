@@ -36,7 +36,7 @@
   <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="./assets/grid/stats-motion-small.svg">
   <source media="(max-width: 640px)" srcset="./assets/grid/stats-small.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/grid/stats-motion.svg">
-  <img src="./assets/grid/stats.svg" width="100%" alt="9 public non-fork repositories on 2026-12-29. Primary language counts: HTML 2, Swift 2, C++ 1, CSS 1, JavaScript 1.">
+  <img src="./assets/grid/stats.svg" width="100%" alt="9 public non-fork repositories on 2026-12-29. Primary language counts: JavaScript 2, HTML 2, Swift 2, C++ 1, CSS 1.">
 </picture>
 </p>
 
@@ -45,7 +45,7 @@
   <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="./assets/grid/contributions-motion-small.svg">
   <source media="(max-width: 640px)" srcset="./assets/grid/contributions-small.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/grid/contributions-motion.svg">
-  <img src="./assets/grid/contributions.svg" width="100%" alt="2025-12-28 to 2026-12-29 · 58 contributions on 14 days. Longest streak within this calendar: 2 days.">
+  <img src="./assets/grid/contributions.svg" width="100%" alt="2025-12-28 to 2026-12-29 · 59 contributions on 14 days. Longest streak within this calendar: 2 days.">
 </picture>
 </p>
 

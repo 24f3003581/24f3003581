@@ -84,13 +84,13 @@
 <g class="tile" style="animation-delay:1638ms"><rect x="56" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
 <g class="tile" style="animation-delay:1657ms"><rect x="73" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
 <g class="tile" style="animation-delay:1676ms"><rect x="90" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
-<g class="tile" style="animation-delay:1695ms"><rect x="107" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
-<g class="tile" style="animation-delay:1714ms"><rect x="124" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
-<g class="tile" style="animation-delay:1733ms"><rect x="141" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
-<g class="tile" style="animation-delay:1752ms"><rect x="158" y="96" width="14.5" height="14.5" rx="2.1" fill="#60c7ff" stroke="none"/></g>
 <g class="line" style="animation-delay:1280ms"><rect x="209" y="69" width="13" height="13" rx="2" fill="#60c7ff" stroke="none"/><text x="231" y="80" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">HTML</text>
 <text x="410" y="80" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">2</text>
 </g>
+<g class="tile" style="animation-delay:1695ms"><rect x="107" y="96" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1714ms"><rect x="124" y="96" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1733ms"><rect x="141" y="96" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1752ms"><rect x="158" y="96" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
 <g class="tile" style="animation-delay:1771ms"><rect x="175" y="96" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
 <g class="tile" style="animation-delay:1790ms"><rect x="22" y="113" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
 <g class="tile" style="animation-delay:1809ms"><rect x="39" y="113" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
@@ -112,16 +112,16 @@
 <g class="tile" style="animation-delay:2113ms"><rect x="141" y="130" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
 <g class="tile" style="animation-delay:2132ms"><rect x="158" y="130" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
 <g class="tile" style="animation-delay:2151ms"><rect x="175" y="130" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2170ms"><rect x="22" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2189ms"><rect x="39" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2208ms"><rect x="56" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2227ms"><rect x="73" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2246ms"><rect x="90" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2265ms"><rect x="107" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="tile" style="animation-delay:2284ms"><rect x="124" y="147" width="14.5" height="14.5" rx="2.1" fill="#2f98f2" stroke="none"/></g>
-<g class="line" style="animation-delay:1630ms"><rect x="209" y="101" width="13" height="13" rx="2" fill="#2f98f2" stroke="none"/><text x="231" y="112" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">Swift</text>
+<g class="line" style="animation-delay:1630ms"><rect x="209" y="101" width="13" height="13" rx="2" fill="#2f98f2" stroke="none"/><text x="231" y="112" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">JavaScript</text>
 <text x="410" y="112" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">2</text>
 </g>
+<g class="tile" style="animation-delay:2170ms"><rect x="22" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2189ms"><rect x="39" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2208ms"><rect x="56" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2227ms"><rect x="73" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2246ms"><rect x="90" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2265ms"><rect x="107" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2284ms"><rect x="124" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
 <g class="tile" style="animation-delay:2303ms"><rect x="141" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
 <g class="tile" style="animation-delay:2322ms"><rect x="158" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
 <g class="tile" style="animation-delay:2341ms"><rect x="175" y="147" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
@@ -136,13 +136,13 @@
 <g class="tile" style="animation-delay:2512ms"><rect x="158" y="164" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
 <g class="tile" style="animation-delay:2531ms"><rect x="175" y="164" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
 <g class="tile" style="animation-delay:2550ms"><rect x="22" y="181" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
-<g class="line" style="animation-delay:1980ms"><rect x="209" y="133" width="13" height="13" rx="2" fill="#186fc7" stroke="none"/><text x="231" y="144" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">C++</text>
-<text x="410" y="144" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">1</text>
+<g class="tile" style="animation-delay:2569ms"><rect x="39" y="181" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2588ms"><rect x="56" y="181" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2607ms"><rect x="73" y="181" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:2626ms"><rect x="90" y="181" width="14.5" height="14.5" rx="2.1" fill="#186fc7" stroke="none"/></g>
+<g class="line" style="animation-delay:1980ms"><rect x="209" y="133" width="13" height="13" rx="2" fill="#186fc7" stroke="none"/><text x="231" y="144" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">Swift</text>
+<text x="410" y="144" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">2</text>
 </g>
-<g class="tile" style="animation-delay:2569ms"><rect x="39" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
-<g class="tile" style="animation-delay:2588ms"><rect x="56" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
-<g class="tile" style="animation-delay:2607ms"><rect x="73" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
-<g class="tile" style="animation-delay:2626ms"><rect x="90" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
 <g class="tile" style="animation-delay:2645ms"><rect x="107" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
 <g class="tile" style="animation-delay:2664ms"><rect x="124" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
 <g class="tile" style="animation-delay:2683ms"><rect x="141" y="181" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
@@ -154,11 +154,11 @@
 <g class="tile" style="animation-delay:2797ms"><rect x="73" y="198" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
 <g class="tile" style="animation-delay:2816ms"><rect x="90" y="198" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
 <g class="tile" style="animation-delay:2835ms"><rect x="107" y="198" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
-<g class="line" style="animation-delay:2330ms"><rect x="209" y="165" width="13" height="13" rx="2" fill="#11447a" stroke="none"/><text x="231" y="176" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">CSS</text>
+<g class="tile" style="animation-delay:2854ms"><rect x="124" y="198" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
+<g class="tile" style="animation-delay:2873ms"><rect x="141" y="198" width="14.5" height="14.5" rx="2.1" fill="#11447a" stroke="none"/></g>
+<g class="line" style="animation-delay:2330ms"><rect x="209" y="165" width="13" height="13" rx="2" fill="#11447a" stroke="none"/><text x="231" y="176" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">C++</text>
 <text x="410" y="176" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">1</text>
 </g>
-<g class="tile" style="animation-delay:2854ms"><rect x="124" y="198" width="14.5" height="14.5" rx="2.1" fill="#7c9cb8" stroke="none"/></g>
-<g class="tile" style="animation-delay:2873ms"><rect x="141" y="198" width="14.5" height="14.5" rx="2.1" fill="#7c9cb8" stroke="none"/></g>
 <g class="tile" style="animation-delay:2892ms"><rect x="158" y="198" width="14.5" height="14.5" rx="2.1" fill="#7c9cb8" stroke="none"/></g>
 <g class="tile" style="animation-delay:2911ms"><rect x="175" y="198" width="14.5" height="14.5" rx="2.1" fill="#7c9cb8" stroke="none"/></g>
 <g class="tile" style="animation-delay:2930ms"><rect x="22" y="215" width="14.5" height="14.5" rx="2.1" fill="#7c9cb8" stroke="none"/></g>
@@ -174,7 +174,7 @@
 <g class="line" style="animation-delay:2680ms"><rect x="209" y="197" width="13" height="13" rx="2" fill="#7c9cb8" stroke="none"/><text x="231" y="208" fill="#ebf5ff" font-size="13.7" font-weight="700" text-anchor="start">Other</text>
 <text x="410" y="208" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">1</text>
 </g>
-<text x="22" y="256" fill="#94b5d4" font-size="13" font-weight="400" text-anchor="start">1 tile ≈ 1% of 7 non-forks with a language</text>
+<text x="22" y="256" fill="#94b5d4" font-size="13" font-weight="400" text-anchor="start">1 tile ≈ 1% of 8 non-forks with a language</text>
 </g>
 </g>
 </svg>
