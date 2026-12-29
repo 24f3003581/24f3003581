@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="67" viewBox="0 0 880 67" role="img">
+<title>Research &amp; labs · 6 highlights · Details &amp; docs</title>
+<g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<rect x="0.5" y="0.5" width="879" height="66" rx="12" fill="#07111c" stroke="#15304d"/><style>@media (prefers-reduced-motion: no-preference){
+  .line,.tile,.drop,.type,.branch,.copy{animation:appear 14s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+  @keyframes appear {0%{opacity:0;transform:translateY(4px)} 3%,90%{opacity:1;transform:none} 93%,100%{opacity:0}}
+  .tile{animation-name:pop}
+  @keyframes pop {0%{opacity:0;transform:scale(.05)} 1.7%{opacity:1;transform:scale(1.08)} 2.6%,90%{opacity:1;transform:none} 93%,100%{opacity:0;transform:scale(.05)}}
+  .drop{animation-name:fall}
+  @keyframes fall {0%{opacity:0;transform:translateY(-46px)} 2.7%{opacity:1;transform:translateY(2px)} 3.7%,90%{opacity:1;transform:none} 93%,100%{opacity:0;transform:translateY(6px)}}
+  .branch{animation-name:grow;transform-origin:top}
+  @keyframes grow {0%{transform:scaleY(0)} 4%,90%{transform:scaleY(1)} 93%,100%{transform:scaleY(0)}}
+  .type{animation-name:type;animation-timing-function:steps(20,end)}
+  @keyframes type {0%,94%,100%{clip-path:inset(0 100% 0 0)} 7%,93%{clip-path:inset(0 0 0 0)}}
+  .copy{animation-name:read}
+  @keyframes read {0%{opacity:.24;transform:translateY(4px)} 3%,94%{opacity:1;transform:none} 97%,100%{opacity:.24}}
+}</style>
+<g transform="translate(0 3)"><rect x="23" y="24" width="6" height="6" rx="1" fill="#11447a" stroke="none"/><rect x="31" y="24" width="6" height="6" rx="1" fill="#2f98f2" stroke="none"/><rect x="39" y="24" width="6" height="6" rx="1" fill="#60c7ff" stroke="none"/><rect x="23" y="32" width="6" height="6" rx="1" fill="#186fc7" stroke="none"/><rect x="31" y="32" width="6" height="6" rx="1" fill="#11447a" stroke="none"/><rect x="39" y="32" width="6" height="6" rx="1" fill="#60c7ff" stroke="none"/><text x="56" y="37" fill="#ebf5ff" font-size="17" font-weight="700" text-anchor="start">Research &amp; labs</text>
+<text x="227.54999999999998" y="37" fill="#94b5d4" font-size="13" font-weight="400" text-anchor="start">6 highlights</text>
+</g>
+<g class="tile" style="animation-delay:180ms"><rect x="355" y="29" width="9" height="9" rx="1.5" fill="#0f2238" stroke="none"/></g>
+<g class="tile" style="animation-delay:242ms"><rect x="367" y="29" width="9" height="9" rx="1.5" fill="#0f2238" stroke="none"/></g>
+<g class="tile" style="animation-delay:304ms"><rect x="379" y="29" width="9" height="9" rx="1.5" fill="#0f2238" stroke="none"/></g>
+<g class="tile" style="animation-delay:366ms"><rect x="391" y="29" width="9" height="9" rx="1.5" fill="#0f2238" stroke="none"/></g>
+<g class="tile" style="animation-delay:428ms"><rect x="403" y="29" width="9" height="9" rx="1.5" fill="#0f2238" stroke="none"/></g>
+<g class="tile" style="animation-delay:490ms"><rect x="415" y="29" width="9" height="9" rx="1.5" fill="#11447a" stroke="none"/></g>
+<g class="tile" style="animation-delay:552ms"><rect x="427" y="29" width="9" height="9" rx="1.5" fill="#11447a" stroke="none"/></g>
+<g class="tile" style="animation-delay:614ms"><rect x="439" y="29" width="9" height="9" rx="1.5" fill="#11447a" stroke="none"/></g>
+<g class="tile" style="animation-delay:676ms"><rect x="451" y="29" width="9" height="9" rx="1.5" fill="#11447a" stroke="none"/></g>
+<g class="tile" style="animation-delay:738ms"><rect x="463" y="29" width="9" height="9" rx="1.5" fill="#11447a" stroke="none"/></g>
+<g class="tile" style="animation-delay:800ms"><rect x="475" y="29" width="9" height="9" rx="1.5" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:862ms"><rect x="487" y="29" width="9" height="9" rx="1.5" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:924ms"><rect x="499" y="29" width="9" height="9" rx="1.5" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:986ms"><rect x="511" y="29" width="9" height="9" rx="1.5" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:1048ms"><rect x="523" y="29" width="9" height="9" rx="1.5" fill="#186fc7" stroke="none"/></g>
+<g class="tile" style="animation-delay:1110ms"><rect x="535" y="29" width="9" height="9" rx="1.5" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1172ms"><rect x="547" y="29" width="9" height="9" rx="1.5" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1234ms"><rect x="559" y="29" width="9" height="9" rx="1.5" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1296ms"><rect x="571" y="29" width="9" height="9" rx="1.5" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1358ms"><rect x="583" y="29" width="9" height="9" rx="1.5" fill="#2f98f2" stroke="none"/></g>
+<g class="tile" style="animation-delay:1420ms"><rect x="595" y="29" width="9" height="9" rx="1.5" fill="#60c7ff" stroke="none"/></g>
+<g class="tile" style="animation-delay:1482ms"><rect x="607" y="29" width="9" height="9" rx="1.5" fill="#60c7ff" stroke="none"/></g>
+<text x="829" y="39" fill="#ebf5ff" font-size="15" font-weight="700" text-anchor="end">Details &amp; docs</text>
+<g class="line" style="animation-delay:450ms"><g transform="translate(841 26)"><path d="M1 13 L13 1 M2 1 H13 V12" fill="none" stroke="#60c7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</g>
+</svg>

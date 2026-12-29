@@ -1,0 +1,42 @@
+[
+  {
+    "id": "apfs",
+    "name": "ApfsMounterRW",
+    "repo": "Apfsmounter-rw",
+    "stack": ["C++", "WinFsp", "Python"],
+    "color": "#f34b7d",
+    "description": "Windows C++ APFS read/write driver investigating Checkpoint-Coherent Shadow Allocation (CCSA). Crash-cut and partial-write tests are independently verified against native macOS fsck."
+  },
+  {
+    "id": "swarvahak",
+    "name": "Swarvahak",
+    "repo": "swarvahak",
+    "stack": ["Swift", "SwiftUI", "Node.js"],
+    "color": "#f05138",
+    "description": "Native iOS 17+ AI call and WhatsApp assistant with on-device TTS, Gemini Live voice studio, smart scheduling and optional cloud relay or SIM bridges."
+  },
+  {
+    "id": "psas",
+    "name": "PSAS Ledger",
+    "repo": "Progressive-Socialist-Administration-System",
+    "stack": ["React", "Node.js", "MongoDB"],
+    "color": "#5cc4ff",
+    "description": "Tamper-evident welfare administration prototype using Ed25519 signed labour credits, SHA-256 hash-chain audit, a Critical Ratio guard and honest GDP metrics."
+  },
+  {
+    "id": "hunind",
+    "name": "Hunind-MacOS",
+    "repo": "Hunind-MacOS",
+    "stack": ["Swift", "SwiftUI", "macOS"],
+    "color": "#f05138",
+    "description": "Background macOS focus utility that monitors target apps with countdown timers and critical system notifications."
+  },
+  {
+    "id": "hetc",
+    "name": "HETC Front Page",
+    "repo": "hetc-front-page-generator",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "color": "#663399",
+    "description": "Live A4 print-ready college front-page generator with two-way iframe sync, auto-advance lines and Bloom's chips."
+  }
+]

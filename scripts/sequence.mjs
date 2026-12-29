@@ -1,0 +1,109 @@
+import { bg, svg, rect, txt, repeat, shift, accent, blues, path, panel } from './draw.mjs';
+import { lit, LETTER_COLS } from './letters.mjs';
+
+export const motion = css =>
+  `<style>@media (prefers-reduced-motion: no-preference){${css}}</style>\n`;
+
+export function cue(kind, ms, body) {
+  return `<g class="${kind}" style="animation-delay:${Math.round(ms)}ms">${body}</g>\n`;
+}
+
+export const timing = motion(`
+  .line,.tile,.drop,.type,.branch,.copy{animation:appear 14s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+  @keyframes appear {0%{opacity:0;transform:translateY(4px)} 3%,90%{opacity:1;transform:none} 93%,100%{opacity:0}}
+  .tile{animation-name:pop}
+  @keyframes pop {0%{opacity:0;transform:scale(.05)} 1.7%{opacity:1;transform:scale(1.08)} 2.6%,90%{opacity:1;transform:none} 93%,100%{opacity:0;transform:scale(.05)}}
+  .drop{animation-name:fall}
+  @keyframes fall {0%{opacity:0;transform:translateY(-46px)} 2.7%{opacity:1;transform:translateY(2px)} 3.7%,90%{opacity:1;transform:none} 93%,100%{opacity:0;transform:translateY(6px)}}
+  .branch{animation-name:grow;transform-origin:top}
+  @keyframes grow {0%{transform:scaleY(0)} 4%,90%{transform:scaleY(1)} 93%,100%{transform:scaleY(0)}}
+  .type{animation-name:type;animation-timing-function:steps(20,end)}
+  @keyframes type {0%,94%,100%{clip-path:inset(0 100% 0 0)} 7%,93%{clip-path:inset(0 0 0 0)}}
+  .copy{animation-name:read}
+  @keyframes read {0%{opacity:.24;transform:translateY(4px)} 3%,94%{opacity:1;transform:none} 97%,100%{opacity:.24}}
+`);
+
+function radial(small) {
+  const bins = Array.from({ length: 44 }, () => []);
+  for (let y = 0; y < 56; y++) {
+    for (let x = 0; x < 56; x++) {
+      const jitter = ((x * 47 + y * 23 + x * y * 31) % 37) / 12;
+      const k = Math.floor(Math.hypot(x - 27.5, y - 27.5) + jitter);
+      bins[k].push(`M${x} ${y}h1.06v1.06H${x}z`);
+    }
+  }
+  const edge = small ? 148 : 244;
+  const at = small ? 20 : 22;
+  return (
+    `<g fill="${bg}" opacity="1" transform="translate(${at} ${at}) scale(${edge / 56})" shape-rendering="crispEdges">` +
+    bins
+      .map((paths, i) => (paths.length ? cue('shutter', i * 34, `<path d="${paths.join('')}"/>`) : ''))
+      .join('') +
+    '</g>'
+  );
+}
+
+export function hero(png, small, identity) {
+  const [w, h, x, y, pitch] = small ? [420, 346, 20, 190, 5.65] : [880, 288, 303, 68, 8.2];
+  const image = `<image width="${w}" height="${h}" xlink:href="data:image/png;base64,${png.toString('base64')}"/>\n`;
+  const css = motion(`
+    .effects{opacity:1}
+    .shutter,.cover,.scramble,.shine{opacity:0;animation:open 14s linear infinite both}
+    @keyframes open {0%{opacity:1} 1.6%,89%{opacity:0} 91%,100%{opacity:1}}
+    .cover{animation-name:unveil}
+    @keyframes unveil {0%{opacity:1} 3%,89%{opacity:0} 91%,100%{opacity:1}}
+    .scramble{animation-name:resolve}
+    @keyframes resolve {0%,10.8%{opacity:1} 13%,90%{opacity:0} 91%,100%{opacity:1}}
+    .shine{animation-name:gleam}
+    @keyframes gleam {0%,20%,27%,100%{opacity:0} 23%{opacity:.9}}
+    @keyframes blink {0%,52%,100%{opacity:1} 65%,87%{opacity:.12}}
+    .cursor{animation:blink 1.65s linear infinite}
+  `);
+  const palette = ['#0d1e30', '#0d1e30', '#0f2339', '#0e3c6d', '#115294', '#1870c6', '#2e98f2', '#5ec8ff'];
+  const columns = repeat(LETTER_COLS, col => {
+    const left = +(pitch * col).toFixed(2);
+    const size = +(pitch * 0.82).toFixed(2);
+    let scatter = '';
+    let name = '';
+    for (let row = 0; row < 7; row++) {
+      const seed = (col * 73 + row * 139 + row * col * 13 + row * row * 7 + col * col * 3) % 101;
+      const top = +(pitch * row).toFixed(2);
+      const index = Math.floor(8 * (seed / 101) ** 1.85);
+      scatter += rect(left, top, size, size, palette[index], 1.2);
+      if (lit(row, col)) name += rect(left, top, size, size, '#daf3ff', 1.2);
+    }
+    const lid = rect(left - 0.24, -0.5, pitch + 0.48, 7 * pitch + 1, bg, 0);
+    return cue('scramble', col * 29, lid + scatter) + cue('cover', col * 27, lid) + cue('shine', col * 33, name);
+  });
+  const cursor = small ? rect(275, 76, 9, 16, accent, 1) : rect(486, 39, 8, 14, accent, 1);
+  const wipe = (ms, wx, wy, ww, wh) => cue('cover', ms, rect(wx, wy, ww, wh, bg, 0));
+  const captions = small
+    ? wipe(0, 180, 39, 224, 63) +
+      wipe(1450, 180, 108, 224, 41) +
+      wipe(1240, 15, 241, 392, 34) +
+      wipe(1480, 15, 276, 392, 58)
+    : wipe(0, 295, 28, 250, 31) +
+      wipe(1250, 718, 127, 150, 28) +
+      wipe(1240, 295, 154, 560, 36) +
+      wipe(1440, 295, 193, 550, 32) +
+      wipe(1600, 295, 228, 220, 35);
+  return svg(
+    w,
+    h,
+    identity,
+    css + image + `<g class="cursor">${cursor}</g><g class="effects" opacity="0">${radial(small)}${shift(x, y, columns)}${captions}</g>`
+  );
+}
+
+export function footer(small) {
+  const w = small ? 420 : 880;
+  const h = 62;
+  const n = small ? 8 : 28;
+  let body = panel(w, h) + timing;
+  body += repeat(n, i =>
+    cue('tile', (i * 1500) / n, rect(23 + i * 12, 26, 9, 9, [blues[1], '#1458a1', blues[2], blues[3], accent][Math.floor((i * 5) / n)], 1.5))
+  );
+  body += txt(w - 54, 36, 'Text version & project links', small ? 14 : 15, '#dceeff', true, 'end');
+  body += shift(w - 39, 24, path('M1 13 L13 1 M2 1 H13 V12', accent, 1.8));
+  return svg(w, h, 'Text version and project links', body);
+}

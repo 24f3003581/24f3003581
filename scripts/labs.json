@@ -1,0 +1,62 @@
+[
+  {
+    "id": "quant",
+    "title": "Quant & AI research",
+    "items": [
+      {
+        "id": "quantqwen",
+        "name": "QuantQwen",
+        "status": "Research",
+        "summary": "Paper-only VLM pipeline; 97 candidates & block bootstrap (adj. p = 0.445).",
+        "url": "./PROFILE.md#quantqwen"
+      },
+      {
+        "id": "rag",
+        "name": "Multimodal RAG",
+        "status": "Prototype",
+        "summary": "Docling, LlamaIndex & hybrid dense/BM25 retrieval for grounded PDF Q&A.",
+        "url": "./PROFILE.md#multimodal-agentic-ai-research-rag"
+      }
+    ]
+  },
+  {
+    "id": "embedded",
+    "title": "Embedded & Team ABBOY",
+    "items": [
+      {
+        "id": "jeevannode",
+        "name": "JeevanNode v4",
+        "status": "Prototype",
+        "summary": "Offline ESP32-S3 SOS node & Flutter/iOS app (AURA 2026 & iCONNECT 2027).",
+        "url": "./PROFILE.md#jeevannode-v4--foreverband"
+      },
+      {
+        "id": "krishishayak",
+        "name": "KrishiShayak",
+        "status": "Simulation",
+        "summary": "ESP32-S3 crop rover design & 17,280-frame Blender sim (SFIC East 2026).",
+        "url": "./PROFILE.md#krishishayak"
+      }
+    ]
+  },
+  {
+    "id": "games",
+    "title": "Games, 3D & apps",
+    "items": [
+      {
+        "id": "village",
+        "name": "Agentic Village",
+        "status": "Prototype",
+        "summary": "Unity 6/URP NavMesh town with Flask + ChromaDB NPC memory & dialogue.",
+        "url": "./PROFILE.md#llm-agentic-village"
+      },
+      {
+        "id": "bhumisuch",
+        "name": "Bhumisuch KMP",
+        "status": "Public Repo",
+        "summary": "KMP crop-yield ML prototype & FastAPI Gemini image analysis service.",
+        "url": "https://github.com/24f3003581/Bhumisuch-KMP"
+      }
+    ]
+  }
+]

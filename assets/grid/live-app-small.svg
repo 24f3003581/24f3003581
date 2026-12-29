@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="132" height="49" viewBox="0 0 132 49" role="img">
+<title>Live App</title>
+<g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<g transform="translate(0 0)"><rect x="0.5" y="0.5" width="127" height="48" rx="12" fill="#07111c" stroke="#15304d"/><g transform="translate(18.36 16)"><g transform="scale(0.7083333333333334)"><path d="M3 5 H21 V19 H3 Z M3 9 H21 M6.5 7 H6.6 M9.5 7 H9.6 M8 14 L10.5 16.5 L16 11.5" fill="none" stroke="#60c7ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="42.36" y="29.285" fill="#ebf5ff" font-size="14.5" font-weight="700" text-anchor="start">Live App</text>
+</g>
+</g>
+</svg>

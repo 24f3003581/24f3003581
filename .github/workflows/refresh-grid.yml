@@ -1,0 +1,39 @@
+name: Refresh profile grid
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 1 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-grid
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == '24f3003581/24f3003581' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check existing generated files
+        run: |
+          node --test scripts/grid.test.mjs
+          node scripts/build.mjs --check
+      - name: Refresh live GitHub stats and contributions
+        run: |
+          node scripts/build.mjs --refresh
+          node scripts/build.mjs --check
+      - name: Commit updated snapshot and charts
+        run: |
+          git add README.md PROFILE.md scripts/snapshot.json assets/grid/stats*.svg assets/grid/contributions*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public GitHub activity"
+          git push

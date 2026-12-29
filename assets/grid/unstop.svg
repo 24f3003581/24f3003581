@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330" height="66" viewBox="0 0 330 66" role="img">
+<title>Unstop</title>
+<g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<g transform="translate(7 0)"><rect x="0.5" y="0.5" width="322" height="65" rx="12" fill="#07111c" stroke="#15304d"/><g transform="translate(25 21)"><g transform="scale(1)"><path d="M8 4 H16 V10 Q16 14 12 14 Q8 14 8 10 Z M8 6 H4 Q4 10 8 10 M16 6 H20 Q20 10 16 10 M12 14 V19 M8 19 H16" fill="none" stroke="#60c7ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="64" y="39.27" fill="#ebf5ff" font-size="19" font-weight="700" text-anchor="start">Unstop</text>
+<g transform="translate(281 23)"><path d="M2 17 L16 3 M4 3 H16 V15" fill="none" stroke="#94b5d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</g>
+</svg>

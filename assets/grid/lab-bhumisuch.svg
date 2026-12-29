@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="432" height="114" viewBox="0 0 432 114" role="img">
+<title>Bhumisuch KMP</title>
+<g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<g transform="translate(6 4)"><rect x="0.5" y="0.5" width="419" height="105" rx="12" fill="#07111c" stroke="#15304d"/><g transform="translate(21 17)"><path d="M4 6 H16 M10 6 V16 M4 16 H16" fill="none" stroke="#2f98f2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="1" y="3" width="6" height="6" rx="1" fill="#60c7ff" stroke="none"/><rect x="13" y="3" width="6" height="6" rx="1" fill="#186fc7" stroke="none"/><rect x="7" y="13" width="6" height="6" rx="1" fill="#2f98f2" stroke="none"/></g>
+<text x="52" y="33" fill="#ebf5ff" font-size="16" font-weight="700" text-anchor="start">Bhumisuch KMP</text>
+<rect x="286" y="19" width="92" height="20" rx="10" fill="#0f2238" stroke="#60c7ff"/><text x="332" y="32.5" fill="#ebf5ff" font-size="10.5" font-weight="700" text-anchor="middle">Public Repo</text>
+<path d="M388 33 l9 -9 m-8 0 h8 v8" fill="none" stroke="#60c7ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="21" y="63" fill="#94b5d4" font-size="14" font-weight="400" text-anchor="start">KMP crop-yield ML prototype &amp; FastAPI</text>
+<text x="21" y="83" fill="#94b5d4" font-size="14" font-weight="400" text-anchor="start">Gemini image analysis service.</text>
+</g>
+</g>
+</svg>
